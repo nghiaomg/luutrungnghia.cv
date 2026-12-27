@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trung Nghia Luu | Full-stack Developer</title>
+<meta name="description" content="Portfolio of Trung Nghia Luu, a backend-focused full-stack developer: NestJS, RabbitMQ, Redis and API security for fintech and taxation systems.">
+<meta property="og:title" content="Trung Nghia Luu | Full-stack Developer">
+<meta property="og:description" content="NestJS, RabbitMQ, Redis and API security for fintech and taxation systems.">
+<meta property="og:type" content="website">
+<!-- Ảnh xem trước cần địa chỉ đầy đủ: đổi tên miền ở đây nếu không đặt tại nghiaomg.xyz -->
+<meta property="og:image" content="https://nghiaomg.xyz/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trung Nghia Luu, full-stack developer, with a cartoon avatar holding backend servers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd53d">
+<link rel="icon" type="image/png" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Song ngữ: nội dung trong thẻ là tiếng Anh (mặc định), thuộc tính data-vi là bản tiếng Việt.
+  Sửa chữ thì sửa cả hai chỗ. Link mở thẳng bản tiếng Việt: ?lang=vi
+-->
+<a class="skip" href="#main" data-vi="Đến nội dung chính">Skip to content</a>
+
+<header class="hero">
+  <svg class="racks" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <pattern id="slots" width="180" height="46" patternUnits="userSpaceOnUse">
+        <rect x="14" y="8" width="152" height="30" rx="7" fill="#ffd53d"/>
+        <circle cx="32" cy="23" r="5" fill="#ffc51c"/><circle cx="50" cy="23" r="5" fill="#ffc51c"/>
+        <path d="M96 18h54M96 28h54" stroke="#ffc51c" stroke-width="4"/>
+      </pattern>
+    </defs>
+    <g fill="#ffc92a">
+      <g transform="translate(620 214)"><rect width="180" height="600" rx="14"/><rect y="14" width="180" height="586" fill="url(#slots)"/></g>
+      <g transform="translate(812 122)"><rect width="180" height="700" rx="14"/><rect y="14" width="180" height="686" fill="url(#slots)"/></g>
+      <g transform="translate(1004 58)"><rect width="180" height="760" rx="14"/><rect y="14" width="180" height="746" fill="url(#slots)"/></g>
+      <g transform="translate(1196 122)"><rect width="180" height="700" rx="14"/><rect y="14" width="180" height="686" fill="url(#slots)"/></g>
+      <g transform="translate(1388 214)"><rect width="180" height="600" rx="14"/><rect y="14" width="180" height="586" fill="url(#slots)"/></g>
+    </g>
+  </svg>
+
+  <nav class="bar wrap" aria-label="Main navigation" data-vi-label="Điều hướng chính">
+    <a class="brand" href="#main">nghiaomg</a>
+    <div class="links">
+      <a href="#du-an" data-vi="Dự án">Projects</a>
+      <a href="#kinh-nghiem" data-vi="Kinh nghiệm">Experience</a>
+      <a href="#ky-nang" data-vi="Kỹ năng">Skills</a>
+      <a href="#lien-he" data-vi="Liên hệ">Contact</a>
+    </div>
+    <button id="lang" type="button" lang="vi" aria-label="Chuyển sang tiếng Việt">VI</button>
+  </nav>
+
+  <div class="stage wrap" id="main">
+    <div class="intro">
+      <h1><span data-vi="Lưu">Trung</span> <span data-vi="Trung">Nghia</span> <span data-vi="Nghĩa">Luu</span></h1>
+      <p class="role" data-vi="Full-stack developer.<br>Bạn thấy nút bấm. Tôi làm phép màu phía sau nó.">Full-stack developer.<br>You see the button. I build the magic behind it.</p>
+      <p data-vi="Hơn 3 năm xây dựng và vận hành hệ thống production trong fintech và thuế: service NestJS, hàng đợi RabbitMQ, cache Redis và API bảo mật kết nối với ngân hàng.">For 3+ years I have built and run production systems in fintech and taxation: NestJS services, RabbitMQ queues, Redis caching and secure APIs that connect to banks.</p>
+      <div class="actions">
+        <a class="btn solid" href="#du-an" data-vi="Xem dự án">See projects</a>
+        <a class="btn" href="mailto:dev.luutrungnghia@gmail.com" data-vi="Gửi email">Send an email</a>
+      </div>
+    </div>
+    <button class="me" type="button" aria-label="Send a request to Nghia's server" data-vi-label="Gửi một request tới server của Nghĩa">
+      <img src="assets/avatar.svg" width="1254" height="1254" alt="Nghĩa's avatar: dark hair with a blue sheen, glasses, white shirt, holding a stack of servers labelled backend" data-vi-alt="Avatar của Nghĩa: tóc tối màu ánh xanh, đeo kính, áo sơ mi trắng, tay ôm chồng server có chữ backend">
+      <span class="bubble" aria-live="polite" data-vi="Thử bấm vào tôi đi.">Go on, press me.</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="band paper" aria-labelledby="h-demo">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-demo" data-vi="Thử gửi một request vào API">Try sending a request to the API</h2>
+        <p data-vi="Việc của backend thường khó nhìn thấy, nên đây là bản mô phỏng nhỏ kiểu bảo mật API nhiều lớp tôi thiết kế cho AZPlus. Chọn một request và xem nó bị chặn ở đâu.">Backend work is hard to see, so here is a small simulation of the layered API security I designed for AZPlus. Pick a request and watch where it gets stopped.</p>
+      </div>
+
+      <div class="cases" role="group" aria-label="Choose a request" data-vi-label="Chọn request">
+        <button type="button" data-case="ok" aria-pressed="true" data-vi="Request hợp lệ">Valid request</button>
+        <button type="button" data-case="ip" aria-pressed="false" data-vi="IP lạ">Unknown IP</button>
+        <button type="button" data-case="key" aria-pressed="false" data-vi="Sai API key">Wrong API key</button>
+        <button type="button" data-case="sign" aria-pressed="false" data-vi="Nội dung bị sửa">Tampered payload</button>
+        <button type="button" data-case="token" aria-pressed="false" data-vi="Token hết hạn">Expired token</button>
+        <button type="button" data-case="role" aria-pressed="false" data-vi="Không đủ quyền">Missing permission</button>
+      </div>
+
+      <div class="rack">
+        <div class="unit"><div class="plate">
+          <ol class="gates">
+            <li class="gate ok"><i></i><b>IP whitelist</b><span>203.0.113.24</span></li>
+            <li class="gate ok"><i></i><b>API key</b><span>Known partner</span></li>
+            <li class="gate ok"><i></i><b data-vi="Chữ ký request">Request signature</b><span>Matches payload</span></li>
+            <li class="gate ok"><i></i><b data-vi="Xác thực">Authentication</b><span>Token still valid</span></li>
+            <li class="gate ok"><i></i><b data-vi="Phân quyền">Role check</b><span>Can create transactions</span></li>
+          </ol>
+          <div class="reply" aria-live="polite">
+            <strong id="code">202 Accepted</strong>
+            <p id="msg">All five checks passed. The transaction goes to RabbitMQ for a worker to process, so the API answers right away.</p>
+          </div>
+        </div></div>
+      </div>
+      <p class="note" data-vi="Chỉ để minh hoạ: chạy ngay trên trình duyệt, không gọi tới hệ thống thật nào.">Illustration only: runs in your browser and does not call any real system.</p>
+    </div>
+  </section>
+
+  <section class="band night" id="du-an" aria-labelledby="h-projects">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-projects" data-vi="Dự án tiêu biểu">Selected projects</h2>
+      </div>
+
+      <div class="rack">
+        <article class="unit"><div class="plate project">
+          <div>
+            <p class="leds" aria-hidden="true"><i></i><i></i></p>
+            <h3>AZPlus</h3>
+            <p class="what" data-vi="Giải pháp tài chính ngân hàng">Banking and financial solutions</p>
+            <p class="meta"><span><b>Lumination</b></span><span data-vi="Full-stack, nhóm 6 người">Full-stack, team of 6</span><span>03/2026 – 06/2026</span></p>
+          </div>
+          <div>
+            <ul>
+              <li data-vi="Thiết kế bảo mật API nhiều lớp: IP whitelist, API key, ký request, xác thực và phân quyền theo vai trò.">Designed multi-layer API security: IP whitelisting, API keys, request signing, authentication and role-based access.</li>
+              <li data-vi="Đọc tài liệu API của bên thứ ba và chuyển thành luồng backend dễ bảo trì.">Turned third-party API documentation into maintainable backend workflows.</li>
+              <li data-vi="Hỗ trợ triển khai, theo dõi runtime và điều tra sự cố production.">Supported deployment, runtime monitoring and production incident investigation.</li>
+              <li data-vi="Làm cả giao diện web bằng Next.js và React.">Also built the web interface with Next.js and React.</li>
+            </ul>
+            <p class="tech"><span>TypeScript</span><span>NestJS</span><span>RabbitMQ</span><span>Redis</span><span>Next.js</span><span>React</span><span>PM2</span></p>
+          </div>
+        </div></article>
+
+        <article class="unit"><div class="plate project">
+          <div>
+            <p class="leds" aria-hidden="true"><i></i><i></i></p>
+            <h3>VPBank</h3>
+            <p class="what">Shop Thịnh Vượng</p>
+            <p class="meta"><span><b>Lumination</b></span><span data-vi="Full-stack, nhóm 7 người">Full-stack, team of 7</span><span>04/2026 – 06/2026</span></p>
+          </div>
+          <div>
+            <ul>
+              <li data-vi="Tích hợp VPBank bằng mã hoá RSA-2048 và xác minh chữ ký số hai chiều.">Integrated VPBank with RSA-2048 encryption and digital signatures verified in both directions.</li>
+              <li data-vi="Tích hợp hệ thống thuế Hilo qua XML, cùng API đối tác có ký request và IP whitelist.">Integrated the Hilo taxation system over XML, plus partner APIs with request signing and IP whitelisting.</li>
+              <li data-vi="Dùng RabbitMQ cho xử lý bất đồng bộ và Redis cache phân tán để giảm tải database.">Used RabbitMQ for asynchronous work and a distributed Redis cache to take load off the database.</li>
+              <li data-vi="Xử lý sự cố production về mã hoá, kết nối đối tác, webhook và đồng bộ dữ liệu.">Resolved production issues in encryption, partner connectivity, webhooks and data sync.</li>
+              <li data-vi="Làm cả giao diện web bằng Next.js và React.">Also built the web interface with Next.js and React.</li>
+            </ul>
+            <p class="tech"><span>TypeScript</span><span>NestJS</span><span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span><span>Next.js</span><span>React</span><span>PM2</span></p>
+          </div>
+        </div></article>
+
+        <article class="unit"><div class="plate project">
+          <div>
+            <p class="leds" aria-hidden="true"><i></i><i></i></p>
+            <h3>LifoSoft Retail</h3>
+            <p class="what" data-vi="Hệ thống quản trị chuỗi cửa hàng bán lẻ">Back-office for retail store chains</p>
+            <p class="meta"><span><b>LifoSoft</b></span><span>Full-stack</span><span>12/2024 – 09/2025</span></p>
+          </div>
+          <div>
+            <ul>
+              <li data-vi="Xây dựng API tồn kho và báo cáo bằng NestJS trên PostgreSQL, chạy bằng Docker.">Built the inventory and reporting APIs with NestJS on PostgreSQL, running in Docker.</li>
+              <li data-vi="Phát triển ứng dụng quản lý sản phẩm, tồn kho, khách hàng, khuyến mãi và nhân sự cho nhiều cửa hàng.">Built the app that manages products, inventory, customers, promotions and staff across multiple stores.</li>
+              <li data-vi="Xây dựng luồng danh mục và tồn kho: SKU, mã vạch, quy đổi đơn vị, FIFO hoặc giá vốn bình quân, nhập hàng và đối soát kiểm kê.">Built the catalog and inventory flows: SKUs, barcodes, unit conversion, FIFO or weighted average cost, receiving and stock counts.</li>
+              <li data-vi="Làm dashboard đa cửa hàng và 15 màn hình báo cáo về bán hàng, tài chính, tồn kho, chấm công, có bộ lọc, KPI và biểu đồ.">Built the multi-store dashboard and 15 report screens for sales, finance, inventory and attendance, with filters, KPIs and charts.</li>
+              <li data-vi="Xây dựng giao diện xếp ca theo tuần, theo dõi giờ làm, làm thêm và chi phí nhân công.">Built the interface for weekly shift scheduling, working hours, overtime and labor cost.</li>
+            </ul>
+            <p class="tech"><span>NestJS</span><span>PostgreSQL</span><span>Docker</span><span>Next.js 15</span><span>React</span><span>TypeScript</span><span>Material UI</span><span>Redux Toolkit</span><span>Chart.js</span></p>
+          </div>
+        </div></article>
+
+        <article class="unit"><div class="plate project">
+          <div>
+            <p class="leds" aria-hidden="true"><i></i><i></i></p>
+            <h3>TONFI</h3>
+            <p class="what" data-vi="Launchpad phi tập trung trên TON">Decentralized launchpad on TON</p>
+            <p class="meta"><span><b>OPTECH Technology</b></span><span data-vi="Full-stack, nhóm 3 người">Full-stack, team of 3</span><span>03/2024 – 07/2024</span></p>
+          </div>
+          <div>
+            <ul>
+              <li data-vi="Xây dựng luồng thanh toán crypto tự động, hỗ trợ token BSC và ERC-20.">Built an automated crypto payment flow supporting BSC and ERC-20 tokens.</li>
+              <li data-vi="Tích hợp MetaMask và TON Wallet để kết nối ví, nạp và rút.">Integrated MetaMask and TON Wallet for connection, deposits and withdrawals.</li>
+              <li data-vi="Viết job định kỳ xác minh giao dịch on-chain, dùng commit và rollback để dữ liệu thanh toán luôn nhất quán.">Wrote scheduled jobs that verify on-chain transactions, with commit and rollback keeping payment data consistent.</li>
+            </ul>
+            <p class="tech"><span>TypeScript</span><span>Express.js</span><span>Next.js</span><span>React</span><span>MySQL</span><span>Web3</span></p>
+          </div>
+        </div></article>
+
+        <article class="unit"><div class="plate compact">
+          <details>
+            <summary>
+              <h3>DROPME.VN</h3>
+              <span class="what" data-vi="Thương mại điện tử mỹ phẩm">Cosmetics e-commerce</span>
+              <span class="period">08/2023 – 12/2023 · OPTECH Technology</span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="project">
+            <div>
+              <p class="meta"><span><b>OPTECH Technology</b></span><span data-vi="Full-stack, làm một mình">Full-stack, solo</span></p>
+            </div>
+            <div>
+              <ul>
+                <li data-vi="Tự làm toàn bộ: storefront Next.js, API Express.js, trang quản trị React và schema MySQL.">Built everything: Next.js storefront, Express.js API, React admin dashboard and the MySQL schema.</li>
+                <li data-vi="Đồng bộ kho và CRM với Odoo ERP theo thời gian thực, giảm rủi ro bán vượt tồn kho.">Synced inventory and CRM with Odoo ERP in real time, reducing the risk of overselling.</li>
+                <li data-vi="Dùng SSR/SSG, CDN ảnh và lazy loading để cải thiện SEO và tốc độ trang.">Used SSR/SSG, an image CDN and lazy loading to improve SEO and page speed.</li>
+              </ul>
+              <p class="tech"><span>TypeScript</span><span>Express.js</span><span>Next.js</span><span>React</span><span>MySQL</span><span>Redis</span></p>
+            </div>
+            </div>
+          </details>
+        </div></article>
+
+        <article class="unit"><div class="plate compact">
+          <details>
+            <summary>
+              <h3>BIS SPORT</h3>
+              <span class="what" data-vi="Thương mại điện tử dụng cụ thể thao">Online sports equipment store</span>
+              <span class="period">03/2023 – 08/2023 · OPTECH Technology</span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="project">
+            <div>
+              <p class="meta"><span><b>OPTECH Technology</b></span><span data-vi="Full-stack, làm một mình">Full-stack, solo</span><span data-vi="Dự án outsource">Outsourcing project</span></p>
+              <a class="site" href="https://bissport.com" target="_blank" rel="noopener">bissport.com</a>
+            </div>
+            <div>
+              <ul>
+                <li data-vi="Tích hợp API KiotViet để quản lý tồn kho và đồng bộ với website theo thời gian thực.">Integrated the KiotViet API to manage inventory and keep stock in sync with the website in real time.</li>
+                <li data-vi="Xây dựng trang quản trị sản phẩm và đơn hàng, có phân quyền theo vai trò.">Built the admin dashboard for managing products and orders, with role-based access control.</li>
+                <li data-vi="Xây dựng danh mục nhiều cấp, tìm kiếm có gợi ý và bộ lọc theo thương hiệu, giá, kích thước, trọng lượng, thông số kỹ thuật.">Built a multi-level catalog with search autocomplete and filters for brand, price, size, weight and technical specs.</li>
+                <li data-vi="Làm biến thể sản phẩm kèm trạng thái còn hàng, giỏ hàng và đặt hàng không cần tài khoản, trả COD hoặc chuyển khoản.">Built product variants with stock status, the cart, and guest checkout with cash on delivery or bank transfer.</li>
+              </ul>
+              <p class="tech"><span>PHP</span><span>CodeIgniter 4</span><span>KiotViet API</span></p>
+            </div>
+            </div>
+          </details>
+        </div></article>
+
+        <article class="unit"><div class="plate compact">
+          <details>
+            <summary>
+              <h3>SEN XANH EVENT</h3>
+              <span class="what" data-vi="Dịch vụ tổ chức sự kiện cho doanh nghiệp">Corporate event services</span>
+              <span class="period">02/2023 – 07/2023 · OPTECH Technology</span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="project">
+            <div>
+              <p class="meta"><span><b>OPTECH Technology</b></span><span data-vi="Full-stack, làm một mình">Full-stack, solo</span><span data-vi="Dự án outsource">Outsourcing project</span></p>
+              <a class="site" href="https://senxanhevent.vn" target="_blank" rel="noopener">senxanhevent.vn</a>
+            </div>
+            <div>
+              <ul>
+                <li data-vi="Xây dựng website với danh mục dịch vụ nhiều cấp và form yêu cầu báo giá gồm thời gian, địa điểm, ngân sách, số khách dự kiến.">Built the website with multi-level service categories and a quote request form covering date, location, budget and headcount.</li>
+                <li data-vi="Xây dựng trang quản trị dịch vụ, sự kiện và bài viết.">Built the admin dashboard for managing services, events and articles.</li>
+                <li data-vi="Làm mục sự kiện đã tổ chức với thư viện ảnh, video, dự án liên quan, cùng tìm kiếm có gợi ý theo sự kiện, dịch vụ, khách hàng.">Built the event portfolio with image galleries, video and related projects, plus live search with suggestions for events, services and clients.</li>
+                <li data-vi="Tích hợp Google Maps đổi theo chi nhánh, YouTube, Google Drive, Zalo và Messenger; làm URL thân thiện SEO và breadcrumb.">Integrated Google Maps with branch switching, YouTube, Google Drive, Zalo and Messenger, with SEO-friendly URLs and breadcrumbs.</li>
+              </ul>
+              <p class="tech"><span>PHP</span><span>CodeIgniter 4</span></p>
+            </div>
+            </div>
+          </details>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sun" id="open-source" aria-labelledby="h-oss">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-oss" data-vi="Mã nguồn mở">Open source</h2>
+        <p data-vi="Dự án cá nhân tôi tự làm, bằng Rust, TypeScript và JavaScript.">Side projects I build on my own, in Rust, TypeScript and JavaScript.</p>
+      </div>
+      <div class="repos">
+        <article class="repo">
+          <h3>Luno Editor</h3>
+          <p data-vi="Trình soạn thảo rich text mã nguồn mở trên nền ProseMirror: bảng, ảnh, lệnh gạch chéo, mention, Markdown, có binding cho React, Vue và Svelte.">An open-source rich text editor built on ProseMirror: tables, images, slash commands, mentions and Markdown, with React, Vue and Svelte bindings.</p>
+          <p class="stack"><span>TypeScript</span><span>ProseMirror</span><span>Vite</span></p>
+          <p class="go">
+            <a href="https://github.com/lunoeditor/luno-editor" target="_blank" rel="noopener" aria-label="Luno Editor on GitHub" data-vi-label="Luno Editor trên GitHub">GitHub</a>
+            <a href="https://lunoeditor.github.io/luno-editor/" target="_blank" rel="noopener" data-vi="Dùng thử">Live demo</a>
+          </p>
+        </article>
+        <article class="repo">
+          <h3>FlashDB</h3>
+          <p data-vi="Ứng dụng desktop cho PostgreSQL, MySQL, DuckDB, MongoDB và Redis, có trợ lý AI chỉ chạy SQL khi bạn đồng ý.">A native desktop client for PostgreSQL, MySQL, DuckDB, MongoDB and Redis, with an AI assistant that only runs SQL you approve.</p>
+          <p class="stack"><span>Rust</span><span>GPUI</span><span>Tokio</span></p>
+          <p class="go">
+            <a href="https://github.com/nghiaomg/FlashDB" target="_blank" rel="noopener" aria-label="FlashDB on GitHub" data-vi-label="FlashDB trên GitHub">GitHub</a>
+          </p>
+        </article>
+        <article class="repo">
+          <h3>Muxbg</h3>
+          <p data-vi="Terminal multiplexer cho Linux và macOS, giữ nguyên các shell đang chạy kể cả khi server của nó bị crash.">A terminal multiplexer for Linux and macOS that keeps your shells alive even when its server crashes.</p>
+          <p class="stack"><span>Rust</span><span>Tokio</span><span>PTY</span></p>
+          <p class="go">
+            <a href="https://github.com/nghiaomg/Muxbg" target="_blank" rel="noopener" aria-label="Muxbg on GitHub" data-vi-label="Muxbg trên GitHub">GitHub</a>
+            <a href="https://nghiaomg.github.io/Muxbg/" target="_blank" rel="noopener" data-vi="Trang giới thiệu">Website</a>
+          </p>
+        </article>
+        <article class="repo">
+          <h3>HideBox</h3>
+          <p data-vi="Extension cho Chrome: trỏ vào bất kỳ thứ gì trên trang web rồi bấm để ẩn, và nhớ lựa chọn đó cho từng trang.">A Chrome extension: point at anything on a web page, click to hide it, and it remembers your choice for each site.</p>
+          <p class="stack"><span>JavaScript</span><span>Manifest V3</span></p>
+          <p class="go">
+            <a href="https://github.com/nghiaomg/ChromeExtension-HideBox" target="_blank" rel="noopener" aria-label="HideBox on GitHub" data-vi-label="HideBox trên GitHub">GitHub</a>
+          </p>
+        </article>
+      </div>
+      <a class="btn solid" href="https://github.com/nghiaomg" target="_blank" rel="noopener" data-vi="Xem tất cả trên GitHub">See all on GitHub</a>
+    </div>
+  </section>
+
+  <section class="band paper" id="kinh-nghiem" aria-labelledby="h-work">
+    <div class="wrap">
+      <div class="head"><h2 id="h-work" data-vi="Kinh nghiệm">Experience</h2></div>
+
+      <article class="job">
+        <p class="when">01/2026 – 06/2026</p>
+        <div><h3>Lumination</h3><p>FullStack Developer</p></div>
+        <ul>
+          <li data-vi="Phát triển và duy trì tích hợp production với <mark>VPBank, Hilo, VETC và OPES</mark> qua kênh API bảo mật.">Developed and maintained production integrations with <mark>VPBank, Hilo, VETC and OPES</mark> over secured API channels.</li>
+          <li data-vi="Thiết kế cache Redis (read-through, write-through, write-back), giảm tải database và tăng tốc phản hồi API.">Designed Redis caching (read-through, write-through, write-back) that cut database load and sped up API responses.</li>
+          <li data-vi="Quản lý và tối ưu database <mark>hơn 5 triệu bản ghi</mark> trên Dev, Staging và Production.">Managed and optimized databases with <mark>over 5 million records</mark> across Dev, Staging and Production.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="when">12/2024 – 12/2025</p>
+        <div><h3>LifoSoft</h3><p>FullStack Developer, remote</p></div>
+        <ul>
+          <li data-vi="Thực hiện các dự án full-stack dài hạn với TypeScript, Node.js, React, Next.js và Docker.">Delivered long-term full-stack projects with TypeScript, Node.js, React, Next.js and Docker.</li>
+          <li data-vi="Làm việc với nhóm phân tán theo GitFlow: chia nhánh, code review và phối hợp release.">Worked with distributed teams on GitFlow: branching, code review and release coordination.</li>
+          <li data-vi="Trao đổi trực tiếp với khách hàng, từ lúc làm rõ yêu cầu đến khi bàn giao.">Talked to clients directly, from clarifying requirements to final delivery.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="when">10/2022 – 11/2024</p>
+        <div><h3>OPTECH Technology</h3><p>FullStack Developer</p></div>
+        <ul>
+          <li data-vi="Tham gia <mark>hơn 30 dự án outsourcing</mark> về thương mại điện tử, tài chính và quản lý doanh nghiệp.">Contributed to <mark>30+ outsourcing projects</mark> in e-commerce, finance and business management.</li>
+          <li data-vi="Phát triển ứng dụng với React, Laravel, Express.js, MySQL và Tailwind CSS, tự quản lý dự án từ yêu cầu đến triển khai.">Built applications with React, Laravel, Express.js, MySQL and Tailwind CSS, running projects independently from requirements to deployment.</li>
+          <li data-vi="Thiết kế schema database, API, trang quản trị và xử lý sự cố production.">Designed database schemas, APIs and admin dashboards, and troubleshot production issues.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="when">2022 – 2026</p>
+        <div><h3>HUTECH</h3><p data-vi="Học vấn">Education</p></div>
+        <p data-vi="Ngành Công nghệ thông tin, Trường Đại học Công nghệ TP.HCM.">Information Technology, Ho Chi Minh City University of Technology.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band sky" id="ky-nang" aria-labelledby="h-skills">
+    <div class="wrap">
+      <div class="head"><h2 id="h-skills" data-vi="Công nghệ tôi dùng">What I work with</h2></div>
+      <dl class="skills">
+        <div class="wide"><dt>Backend</dt><dd>Node.js, TypeScript, NestJS, Express.js, PHP, Laravel, CodeIgniter, Rust</dd></div>
+        <div class="wide"><dt data-vi="Bảo mật API">API security</dt><dd data-vi="OAuth 2.0, API key, RSA-2048, chữ ký số, ký request, IP whitelist">OAuth 2.0, API keys, RSA-2048, digital signatures, request signing, IP whitelisting</dd></div>
+        <div><dt>Database</dt><dd>PostgreSQL, MySQL, MongoDB</dd></div>
+        <div><dt data-vi="Kiến trúc">Architecture</dt><dd data-vi="RESTful API, microservices, event-driven, xử lý bất đồng bộ với RabbitMQ">RESTful APIs, microservices, event-driven, asynchronous processing with RabbitMQ</dd></div>
+        <div><dt data-vi="Hiệu năng">Performance</dt><dd data-vi="Redis, chiến lược cache, tối ưu truy vấn, background job">Redis, caching strategies, query optimization, background jobs</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Ant Design</dd></div>
+        <div><dt>Testing</dt><dd>Jest, Mocha, unit test, API test</dd></div>
+        <div><dt data-vi="DevOps và công cụ">DevOps and tools</dt><dd>Docker, GitHub Actions, CI/CD, PM2, Git, GitFlow, Postman, Swagger/OpenAPI</dd></div>
+        <div class="half"><dt data-vi="Công cụ AI">AI tools</dt><dd class="tools"><span><img src="assets/logos/claudecode.svg" width="24" height="24" alt="">Claude Code</span><span><img src="assets/logos/codex.svg" width="24" height="24" alt="">Codex</span><span><img src="assets/logos/deepseek.svg" width="24" height="24" alt="">DeepSeek Harness</span></dd></div>
+        <div class="half"><dt data-vi="Kiến trúc AI">AI architecture</dt><dd data-vi="Dune: kiến trúc dành cho code do agent viết, quy tắc được kiểm bằng lint và CI. Học theo bài viết của Lauren Tan về Grok Bot.">Dune: an architecture for agent-written code, with rules enforced by lint and CI. Learned from Lauren Tan's writing on Grok Bot.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="lien-he">
+  <div class="wrap">
+    <div>
+      <h2 data-vi="Liên hệ">Get in touch</h2>
+      <p data-vi="Bạn đang tuyển người, hoặc có hệ thống cần làm backend? Gửi email là cách nhanh nhất.">Hiring, or have a system that needs backend work? Email is the fastest way to reach me.</p>
+      <a class="mail" href="mailto:dev.luutrungnghia@gmail.com">dev.luutrungnghia<wbr>@gmail.com</a>
+      <div class="actions">
+        <button class="btn solid" id="copy" type="button" data-vi="Sao chép email">Copy email</button>
+        <a class="btn" href="https://nghiaomg.xyz">nghiaomg.xyz</a>
+      </div>
+      <p class="place" data-vi="Thành phố Thủ Đức, TP. Hồ Chí Minh">Thu Duc City, Ho Chi Minh City, Vietnam</p>
+    </div>
+    <div class="peek" aria-hidden="true"><img src="assets/avatar.svg" width="1254" height="1254" alt=""></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="hero.js"></script>
+<script src="reveal.js"></script>
+</body>
+</html>
