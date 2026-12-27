@@ -103,6 +103,36 @@
 
   $$('.cases button').forEach((b) => b.addEventListener('click', () => send(b.dataset.case)));
 
+  /* ---------- Thu gọn danh sách dài trên điện thoại ---------- */
+
+  const more = $$('.project ul')
+    .filter((list) => list.children.length > 3 && !list.closest('.compact'))
+    .map((list, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'more';
+      list.id = `points-${i}`;
+      list.classList.add('long');
+      button.setAttribute('aria-controls', list.id);
+      list.after(button);
+      return { list, button };
+    });
+
+  const labelMore = () => more.forEach(({ list, button }) => {
+    const open = list.classList.contains('open');
+    const rest = list.children.length - 2;
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open
+      ? { vi: 'Thu gọn', en: 'Show less' }[lang]
+      : { vi: `Xem thêm ${rest} ý`, en: `Show ${rest} more` }[lang];
+  });
+
+  more.forEach(({ list, button }) => button.addEventListener('click', () => {
+    list.classList.toggle('open');
+    labelMore();
+  }));
+  labelMore();
+
   /* ---------- Song ngữ ---------- */
 
   const texts = $$('[data-vi]').map((el) => ({ el, en: el.innerHTML, vi: el.dataset.vi }));
@@ -122,6 +152,7 @@
     toggle.setAttribute('aria-label', other === 'en' ? 'Switch to English' : 'Chuyển sang tiếng Việt');
     run++; // dừng lượt mô phỏng đang chạy
     showResult(current);
+    labelMore();
   };
 
   const store = {

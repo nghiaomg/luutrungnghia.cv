@@ -48,6 +48,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .skip { position: absolute; left: 16px; top: -80px; z-index: 5; background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 12px; }
 .skip:focus { top: 12px; }
 
+/* Thanh cuộn theo màu avatar. Điện thoại dùng thanh cuộn của hệ điều hành */
+::-webkit-scrollbar { width: 16px; height: 16px; }
+::-webkit-scrollbar-track { background: var(--night); }
+::-webkit-scrollbar-thumb { min-height: 56px; background: var(--sun); border: 3px solid var(--night); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--green); }
+::-webkit-scrollbar-thumb:active { background: var(--cyan); }
+::-webkit-scrollbar-corner { background: var(--night); }
+/* Firefox: chỉ đặt khi không có ::-webkit-scrollbar, vì scrollbar-color sẽ ghi đè kiểu ở trên */
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-color: var(--sun) var(--night); }
+}
+
 /* Nút */
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
@@ -224,18 +236,48 @@ mark { background: var(--sun); color: inherit; font-weight: 700; padding: 1px 5p
   .links { order: 3; width: calc(100% + 20px); justify-content: space-between; margin-inline: -10px; }
   .links a { padding: 0 10px; font-size: 16px; }
   @media (max-width: 400px) { .links a { padding: 0 8px; font-size: 15px; } }
-  .stage { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .intro { padding-block: 16px 8px; }
-  h1 { font-size: clamp(44px, 14vw, 88px); }
+  /* Điện thoại: tên, avatar, nút đều nằm trong màn hình đầu; đoạn giới thiệu xuống sau */
+  .stage { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding-block: 8px 28px; }
+  .intro { display: contents; }
+  h1 { font-size: clamp(32px, 10.2vw, 72px); line-height: 1.18; }
   h1 span { display: inline; }
-  .me { width: 108%; max-width: none; margin-inline: -4%; margin-bottom: -7%; }
+  .role { font-size: 17px; }
+  /* Avatar đứng trên một vạch kẻ, đúng chỗ đáy áo trong SVG */
+  button.me { order: 1; align-self: center; width: min(100%, 340px, 42svh); min-width: 240px; margin: 0; border-bottom: var(--line); border-radius: 0; }
+  .me > img, .me > svg { margin-bottom: -5.6%; }
+  .bubble { max-width: 9.5rem; right: -12px; font-size: 14px; padding: 8px 12px; }
+  .intro .actions { order: 2; margin-top: 4px; flex-wrap: nowrap; }
+  .intro .actions .btn { flex: 1 1 0; padding-inline: 10px; }
+  .intro p:not(.role) { order: 3; margin-top: 6px; }
   .mail { font-size: clamp(17px, 5vw, 38px); }
   .contact .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .contact .wrap > div:first-child { padding-bottom: 28px; }
 }
 
+.more { display: none; }
+
 @media (max-width: 560px) {
   .skills div, .skills .wide, .skills .half { grid-column: 1 / -1; }
+
+  /* Bớt lớp viền lồng nhau để chữ có chỗ */
+  .wrap { width: calc(100% - 32px); }
+  .band { padding-block: 48px; }
+  .rack { --d: 8px; }
+  .unit { padding: 5px; }
+  .plate { padding: 18px 16px; border-width: 3px; }
+  .compact .project { padding: 4px 16px 18px; }
+
+  .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .cases button { padding: 6px 8px; font-size: 15px; line-height: 1.35; }
+
+  /* Danh sách dài chỉ hiện 2 ý đầu, bấm để xem hết (nút do script.js thêm) */
+  .project ul.long:not(.open) li:nth-child(n+3) { display: none; }
+  .more { display: block; width: 100%; min-height: 44px; margin-top: 14px; background: transparent; color: var(--sun); border: 2px solid var(--cyan); border-radius: 12px; font-weight: 700; }
+}
+
+@media print {
+  .project ul.long li { display: list-item !important; }
+  .more { display: none !important; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
